@@ -1,0 +1,213 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  /* Custom subtle scrollbars */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(148, 163, 184, 0.25);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(148, 163, 184, 0.45);
+  }
+}
+
+/* ================= VISUAL THEMES ================= */
+
+/* Tokyo Night Theme */
+html[data-theme='tokyo'] body,
+html[data-theme='tokyo'] .bg-slate-950 {
+  background-color: #0b0e17 !important;
+}
+html[data-theme='tokyo'] .bg-slate-950\/85,
+html[data-theme='tokyo'] .bg-slate-950\/80,
+html[data-theme='tokyo'] .bg-slate-950\/70,
+html[data-theme='tokyo'] .bg-slate-950\/60,
+html[data-theme='tokyo'] .bg-slate-950\/50 {
+  background-color: rgba(15, 19, 34, 0.85) !important;
+}
+html[data-theme='tokyo'] .bg-slate-900,
+html[data-theme='tokyo'] .bg-slate-900\/95,
+html[data-theme='tokyo'] .bg-slate-900\/80,
+html[data-theme='tokyo'] .bg-slate-900\/70,
+html[data-theme='tokyo'] .bg-slate-900\/60,
+html[data-theme='tokyo'] .bg-slate-900\/50 {
+  background-color: #13182b !important;
+}
+html[data-theme='tokyo'] .border-slate-800,
+html[data-theme='tokyo'] .border-slate-800\/80,
+html[data-theme='tokyo'] .border-slate-800\/70 {
+  border-color: #242d4a !important;
+}
+html[data-theme='tokyo'] .border-slate-700 {
+  border-color: #323e66 !important;
+}
+html[data-theme='tokyo'] .bg-slate-800 {
+  background-color: #1d2542 !important;
+}
+
+/* Light Theme */
+html[data-theme='light'] body {
+  background-color: #f1f5f9 !important;
+  color: #0f172a !important;
+}
+html[data-theme='light'] .bg-slate-950 {
+  background-color: #f1f5f9 !important;
+}
+html[data-theme='light'] .bg-slate-950\/85,
+html[data-theme='light'] .bg-slate-950\/80,
+html[data-theme='light'] .bg-slate-950\/70,
+html[data-theme='light'] .bg-slate-950\/60,
+html[data-theme='light'] .bg-slate-950\/50 {
+  background-color: #f8fafc !important;
+}
+html[data-theme='light'] .bg-slate-900,
+html[data-theme='light'] .bg-slate-900\/95,
+html[data-theme='light'] .bg-slate-900\/90,
+html[data-theme='light'] .bg-slate-900\/80,
+html[data-theme='light'] .bg-slate-900\/70,
+html[data-theme='light'] .bg-slate-900\/60,
+html[data-theme='light'] .bg-slate-900\/50,
+html[data-theme='light'] .bg-slate-900\/40 {
+  background-color: #ffffff !important;
+}
+html[data-theme='light'] .bg-slate-800 {
+  background-color: #e2e8f0 !important;
+}
+html[data-theme='light'] .hover\:bg-slate-800:hover,
+html[data-theme='light'] .hover\:bg-slate-800\/70:hover,
+html[data-theme='light'] .hover\:bg-slate-900\/80:hover,
+html[data-theme='light'] .hover\:bg-slate-700:hover {
+  background-color: #e2e8f0 !important;
+}
+html[data-theme='light'] .border-slate-800,
+html[data-theme='light'] .border-slate-800\/80,
+html[data-theme='light'] .border-slate-800\/70,
+html[data-theme='light'] .divide-slate-800\/80 > :not(:last-child),
+html[data-theme='light'] .divide-slate-800\/70 > :not(:last-child) {
+  border-color: #e2e8f0 !important;
+}
+html[data-theme='light'] .border-slate-700 {
+  border-color: #cbd5e1 !important;
+}
+html[data-theme='light'] .text-white:not(
+    .bg-indigo-600,
+    .bg-indigo-500,
+    .bg-emerald-600,
+    .bg-emerald-500,
+    .bg-cyan-600,
+    .bg-cyan-500,
+    .bg-violet-600,
+    .bg-rose-600,
+    .bg-slate-700,
+    .bg-gradient-to-br,
+    .bg-gradient-to-r,
+    .bg-indigo-600 *,
+    .bg-emerald-600 *,
+    .bg-cyan-600 *,
+    .bg-violet-600 *,
+    .bg-rose-600 *,
+    .bg-slate-700 *
+  ) {
+  color: #0f172a !important;
+}
+html[data-theme='light'] .text-slate-100,
+html[data-theme='light'] .text-slate-200 {
+  color: #1e293b !important;
+}
+html[data-theme='light'] .text-slate-300 {
+  color: #334155 !important;
+}
+html[data-theme='light'] .text-slate-400 {
+  color: #64748b !important;
+}
+html[data-theme='light'] .text-indigo-300 {
+  color: #4f46e5 !important;
+}
+html[data-theme='light'] .text-cyan-300,
+html[data-theme='light'] .text-cyan-400 {
+  color: #0891b2 !important;
+}
+html[data-theme='light'] .text-emerald-300,
+html[data-theme='light'] .text-emerald-200 {
+  color: #059669 !important;
+}
+html[data-theme='light'] .text-amber-300,
+html[data-theme='light'] .text-amber-200,
+html[data-theme='light'] .text-amber-100\/90 {
+  color: #b45309 !important;
+}
+html[data-theme='light'] .text-rose-300 {
+  color: #e11d48 !important;
+}
+html[data-theme='light'] .text-violet-300 {
+  color: #7c3aed !important;
+}
+html[data-theme='light'] .bg-white.text-slate-950 {
+  background-color: #0f172a !important;
+  color: #ffffff !important;
+}
+html[data-theme='light'] .bg-slate-800.text-white {
+  background-color: #334155 !important;
+  color: #ffffff !important;
+}
+html[data-theme='light'] .rich-content {
+  color: #1e293b !important;
+}
+
+/* Rich text editor and rendered HTML styles */
+.rich-content ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin: 0.4rem 0;
+}
+.rich-content ol {
+  list-style-type: decimal;
+  padding-left: 1.5rem;
+  margin: 0.4rem 0;
+}
+.rich-content a {
+  color: #818cf8;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.rich-content a:hover {
+  color: #a5b4fc;
+}
+.rich-content:empty::before {
+  content: attr(data-placeholder);
+  color: #64748b;
+  pointer-events: none;
+}
+
+/* Print stylesheet so the Career/CV module prints cleanly as a PDF resume */
+@media print {
+  body {
+    background: white !important;
+    color: #0f172a !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only-cv {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+    background: white !important;
+    color: #0f172a !important;
+  }
+}
